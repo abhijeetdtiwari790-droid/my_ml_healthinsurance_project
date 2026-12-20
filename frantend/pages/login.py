@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 import time
-API_url = "http://127.0.0.1:5000/api/login"
+API_url = "https://my-ml-healthinsurance-project.onrender.com/api/login"
 
 def login_page():
     st.title("Login")
