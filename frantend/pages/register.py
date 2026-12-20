@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_url = "http://127.0.0.1:5000/api/register"
+API_url = "https://my-ml-healthinsurance-project.onrender.com/api/register"
 def register_page():
     st.title("Registeration Form")
 
