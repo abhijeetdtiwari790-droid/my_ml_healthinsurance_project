@@ -1,0 +1,15 @@
+[theme]
+# Primary accent color for interactive elements (buttons, sliders, checkboxes)
+primaryColor = "#0284C7"
+
+# Main content area background color (very light sky tint)
+backgroundColor = "#F0F9FF"
+
+# Sidebar and widget background color (soft ice blue)
+secondaryBackgroundColor = "#d3ecfd"
+
+# Main text color (deep slate blue-gray for high contrast readability)
+textColor = "#0F172A"
+
+# Font family ("sans serif", "serif", or "monospace")
+font = "sans serif"
