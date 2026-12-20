@@ -2,6 +2,7 @@ streamlit
 matplotlib
 plotly
 numpy
+seaborn
 pandas
 google-genai
 requests
