@@ -2,7 +2,8 @@ import streamlit as st
 import pandas as pd
 import requests
 
-API_URL = "http://127.0.0.1:5000/api/get_predictions"
+API_URL = "https://my-ml-healthinsurance-project.onrender.com/api/get_predictions"
+
 
 def view_dataset():
     st.title("Health Insurance Model Training")
